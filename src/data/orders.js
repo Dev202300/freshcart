@@ -1,0 +1,117 @@
+export const orders = [
+  {
+    id: "98D67DAC",
+    date: "Apr 6, 2026",
+    status: "Delivered",
+    items: [
+      { id: 1, qty: 2 },
+      { id: 4, qty: 1 },
+    ],
+    subtotal: 230.0,
+    delivery: 0,
+    tax: 18.4,
+    total: 248.4,
+    address: {
+      label: "Home",
+      line1: "New Market Road",
+      line2: "New York, NY 876543",
+    },
+    otp: "754730",
+    partner: "Rahul",
+    timeline: [
+      { label: "Placed", time: "Apr 6, 01:23 PM", done: true },
+      { label: "Confirmed", time: "Apr 6, 01:24 PM", done: true },
+      { label: "Assigned", time: "Apr 6, 01:24 PM", done: true },
+      { label: "Packed", time: "Apr 6, 01:24 PM", done: true },
+      { label: "Out for Delivery", time: "Apr 6, 01:24 PM", done: true },
+      { label: "Delivered", time: "Apr 6, 02:10 PM", done: true },
+    ],
+  },
+  {
+    id: "98D67DAD",
+    date: "Apr 6, 2026",
+    status: "Out for Delivery",
+    items: [
+      { id: 1, qty: 2 },
+      { id: 4, qty: 1 },
+    ],
+    subtotal: 230.0,
+    delivery: 0,
+    tax: 18.4,
+    total: 248.4,
+    address: {
+      label: "Home",
+      line1: "New Market Road",
+      line2: "New York, NY 876543",
+    },
+    otp: "754730",
+    partner: "Rahul",
+    timeline: [
+      { label: "Placed", time: "Apr 6, 01:23 PM", done: true },
+      { label: "Confirmed", time: "Apr 6, 01:24 PM", done: true },
+      { label: "Assigned", time: "Apr 6, 01:24 PM", done: true },
+      { label: "Packed", time: "Apr 6, 01:24 PM", done: true },
+      { label: "Out for Delivery", time: "Apr 6, 01:24 PM", done: true },
+      { label: "Delivered", time: "", done: false },
+    ],
+  },
+];
+
+export const reviews = [
+  {
+    initials: "ST",
+    name: "Sneha T.",
+    date: "4 Apr 2026",
+    rating: 4,
+    text: "Quality is decent but I expected it to be a bit fresher. Still a solid buy overall.",
+    helpful: 11,
+  },
+  {
+    initials: "RM",
+    name: "Rahul M.",
+    date: "31 Mar 2026",
+    rating: 5,
+    text: "Exceeded my expectations. The taste and freshness were top-notch. Five stars!",
+    helpful: 15,
+  },
+  {
+    initials: "KP",
+    name: "Karan P.",
+    date: "24 Mar 2026",
+    rating: 5,
+    text: "Good value for the price. Packaging was neat and delivery was on time.",
+    helpful: 17,
+  },
+  {
+    initials: "ST",
+    name: "Sneha T.",
+    date: "17 Mar 2026",
+    rating: 4,
+    text: "Good value for the price. Packaging was neat and delivery was on time.",
+    helpful: 11,
+  },
+  {
+    initials: "AS",
+    name: "Ananya S.",
+    date: "3 Mar 2026",
+    rating: 5,
+    text: "Absolutely love this product! Fresh and great quality. Will definitely order again.",
+    helpful: 6,
+  },
+  {
+    initials: "ST",
+    name: "Sneha T.",
+    date: "18 Feb 2026",
+    rating: 4,
+    text: "Exceeded my expectations. The taste and freshness were top-notch. Five stars!",
+    helpful: 15,
+  },
+];
+
+export const ratingBreakdown = [
+  { stars: 5, count: 3 },
+  { stars: 4, count: 3 },
+  { stars: 3, count: 0 },
+  { stars: 2, count: 0 },
+  { stars: 1, count: 0 },
+];
