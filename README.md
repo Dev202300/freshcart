@@ -1,5 +1,7 @@
 # FreshCart — Grocery Delivery App
 
+[Live demo](https://freshcart-coral-eta.vercel.app/)
+
 A grocery e-commerce front-end built with **Vite**, **React**, **React Router**,
 **Tailwind CSS v4**, and **GSAP**.
 
